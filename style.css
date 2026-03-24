@@ -1,0 +1,33 @@
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+}
+
+.carousel-caption h1 {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+}
+
+.card {
+    border-radius: 10px;
+}
+/* ทำให้รูปสูงเท่าตัวอย่าง */
+.carousel-item img {
+  height: 400px;
+  object-fit: cover;
+}
+
+/* ปรับตำแหน่ง caption */
+.carousel-caption {
+  top: 0;
+  bottom: 0;
+}
+
+/* ข้อความกลาง */
+.banner-text {
+  color: white;
+  font-weight: bold;
+  font-size: 32px;
+  text-align: center;
+}
